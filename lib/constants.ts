@@ -123,10 +123,39 @@ export const PACKAGES = [
 export type PackageId = (typeof PACKAGES)[number]['id'];
 
 export const ADDONS = [
-  { id: 'instagram', name: 'Instagram DM Auto-Reply', price: 5000, description: 'AI replies to Instagram DMs and routes qualified leads to WhatsApp.' },
-  { id: 'webchat', name: 'Website Live Chat Widget', price: 4000, description: 'Embedded chat that captures and qualifies leads on your website.' },
-  { id: 'gads', name: 'Google Ads Lead Sync', price: 6000, description: 'Direct integration with Google Ads lead form extensions.' },
-  { id: 'meta', name: 'Meta Ads Lead Sync', price: 6000, description: 'Direct integration with Facebook & Instagram lead ads.' },
-  { id: 'review', name: 'Review Request Automation', price: 3500, description: 'Auto-trigger Google review requests post-consultation.' },
-  { id: 'reactivation', name: 'Old Lead Reactivation', price: 8000, description: 'Re-engage 6-month-old leads with personalised AI sequences.' }
+  {
+    id: 'meta-leadgen',
+    name: 'Meta Lead Gen',
+    price: 20000,
+    description: 'Campaign creation & optimisation across Facebook + Instagram.',
+    iconName: 'Megaphone'
+  },
+  {
+    id: 'google-leadgen',
+    name: 'Google Lead Gen',
+    price: 20000,
+    description: 'Search + Display campaign creation & optimisation.',
+    iconName: 'Search'
+  },
+  {
+    id: 'social-media',
+    name: 'Social Media Mgmt',
+    price: 15000,
+    description: '12 posts per month — 8 statics + 4 reels, fully produced.',
+    iconName: 'Instagram'
+  },
+  {
+    id: 'seo',
+    name: 'Advanced SEO',
+    price: 15000,
+    description: 'Technical + content SEO — built to rank, not just exist.',
+    iconName: 'TrendingUp'
+  },
+  {
+    id: 'consultation',
+    name: 'Growth Consultation',
+    price: 8000,
+    description: '90-minute strategy session with the Wonder team.',
+    iconName: 'Target'
+  }
 ] as const;
